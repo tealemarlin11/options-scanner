@@ -1,160 +1,45 @@
 {
- "generated": "2026-12-01T06:00:26+00:00",
+ "generated": "2026-12-02T13:13:17+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 21.96,
-  "vix3m": 22.63,
-  "ratio": 0.97,
+  "vix": 19.28,
+  "vix3m": 20.78,
+  "ratio": 0.928,
   "on": false
  },
  "events": {
-  "blocked": false,
-  "reason": null,
+  "blocked": true,
+  "reason": "Event blackout: JOBS 2026-12-04",
   "upcoming": [
    {
     "name": "JOBS",
     "date": "2026-12-04",
-    "days": 3
+    "days": 2
    },
    {
     "name": "FOMC",
     "date": "2026-12-09",
-    "days": 8
+    "days": 7
    },
    {
     "name": "CPI",
     "date": "2026-12-10",
-    "days": 9
+    "days": 8
    }
   ],
   "stale": false
  },
  "pause": null,
- "blocked": null,
+ "blocked": "Event blackout: JOBS 2026-12-04",
  "risk_pct": 0.015,
  "account_size": 50000,
  "max_open": 3,
  "tickets": [],
  "no_trade": [
   {
-   "ticker": "SPY",
-   "spot": 732.92,
-   "trend": {
-    "state": "DOWN",
-    "close": 732.92,
-    "sma200": 733.6,
-    "sma50": 756.63
-   },
-   "iv_rank": 37.9,
-   "rank_source": "^VIX",
-   "reason": "Liquidity or pricing rules not met",
-   "details": [
-    "2027-01-15: open interest 0 under 500; open interest 0 under 500",
-    "2027-01-29: thin chain"
-   ],
-   "structure": "PDS"
-  },
-  {
-   "ticker": "QQQ",
-   "spot": 658.15,
-   "trend": {
-    "state": "DOWN",
-    "close": 658.15,
-    "sma200": 683.98,
-    "sma50": 704.47
-   },
-   "iv_rank": 47.3,
-   "rank_source": "^VXN",
-   "reason": "Liquidity or pricing rules not met",
-   "details": [
-    "2027-01-15: could not pair strikes by delta",
-    "2027-01-29: thin chain"
-   ],
-   "structure": "PDS"
-  },
-  {
-   "ticker": "IWM",
-   "spot": 273.6,
-   "trend": {
-    "state": "DOWN",
-    "close": 273.6,
-    "sma200": 279.7,
-    "sma50": 276.72
-   },
-   "iv_rank": 97.7,
-   "rank_source": "20-day realized vol (fallback)",
-   "reason": "Liquidity or pricing rules not met",
-   "details": [
-    "2027-01-15: thin chain",
-    "2027-01-08: thin chain",
-    "2026-12-31: thin chain"
-   ],
-   "structure": "CCS"
-  },
-  {
-   "ticker": "GLD",
-   "spot": 332.15,
-   "trend": {
-    "state": "DOWN",
-    "close": 332.15,
-    "sma200": 402.57,
-    "sma50": 368.38
-   },
-   "iv_rank": 40.7,
-   "rank_source": "^GVZ",
-   "reason": "Liquidity or pricing rules not met",
-   "details": [
-    "2027-01-15: could not pair strikes by delta"
-   ],
-   "structure": "PDS"
-  },
-  {
-   "ticker": "TLT",
-   "spot": 81.51,
-   "trend": {
-    "state": "MIXED",
-    "close": 81.51,
-    "sma200": 83.96,
-    "sma50": 80.13
-   },
-   "iv_rank": 76.1,
-   "rank_source": "20-day realized vol (fallback)",
-   "reason": "Trend mixed: close is between the 50 and 200 day averages"
-  },
-  {
-   "ticker": "XLE",
-   "spot": 62.22,
-   "trend": {
-    "state": "UP",
-    "close": 62.22,
-    "sma200": 59.91,
-    "sma50": 64.33
-   },
-   "iv_rank": 16.3,
-   "rank_source": "^OVX",
-   "reason": "Liquidity or pricing rules not met",
-   "details": [
-    "2027-01-15: open interest 34 under 500; bid-ask 5.15 too wide; open interest 207 under 500; bid-ask 1.55 too wide; cost 5.55 over 40% of the 7 width; slippage 3.35 is 60% of the cost"
-   ],
-   "structure": "CDS"
-  },
-  {
-   "ticker": "XLF",
-   "spot": 56.87,
-   "trend": {
-    "state": "UP",
-    "close": 56.87,
-    "sma200": 54.1,
-    "sma50": 55.89
-   },
-   "iv_rank": 37.9,
-   "rank_source": "^VIX",
-   "reason": "Liquidity or pricing rules not met",
-   "details": [
-    "2027-01-15: thin chain"
-   ],
-   "structure": "CDS"
+   "ticker": "ALL",
+   "reason": "Event blackout: JOBS 2026-12-04"
   }
  ],
  "positions": [],
@@ -169,7 +54,49 @@
   "groups_held": {},
   "max_open": 3
  },
- "tail": null,
+ "tail": {
+  "structure": "TAIL",
+  "dte": 58,
+  "legs": [
+   {
+    "action": "BUY",
+    "type": "put",
+    "strike": 665.0,
+    "bid": 3.88,
+    "ask": 4.17,
+    "mid": 4.03,
+    "oi": 1742,
+    "volume": 737,
+    "delta": -0.1
+   },
+   {
+    "action": "SELL",
+    "type": "put",
+    "strike": 590.0,
+    "bid": 1.35,
+    "ask": 1.51,
+    "mid": 1.43,
+    "oi": 1045,
+    "volume": 44,
+    "delta": -0.03
+   }
+  ],
+  "net_mid": 2.6,
+  "natural": 2.82,
+  "width": 75.0,
+  "max_loss_per_contract": 259.5,
+  "pass": false,
+  "fails": [
+   "bid-ask 0.16 too wide",
+   "slippage 0.22 is 9% of the cost"
+  ],
+  "ticker": "SPY",
+  "expiry": "2027-01-29",
+  "balance": 0,
+  "can_buy": 0.0,
+  "worst_fill": 2.71,
+  "order": "Put debit spread (hedge): BUY 1 SPY 2027-01-29 665 put and SELL 1 SPY 2027-01-29 590 put. Limit 2.60 debit (You pay). Do not accept worse than 2.71. In tastytrade this is a Long Put Vertical (debit), not a Short Put Vertical."
+ },
  "stats": {
   "closed": 0,
   "total_pnl": 0,
