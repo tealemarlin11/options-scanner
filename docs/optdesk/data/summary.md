@@ -1,4 +1,4 @@
-Option desk, 2026-12-02
+Option desk, 2026-12-03
 Stress brake: off
 NEW TRADES BLOCKED: Event blackout: JOBS 2026-12-04
 
