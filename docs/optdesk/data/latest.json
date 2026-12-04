@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-03T17:26:50+00:00",
+ "generated": "2026-12-04T22:41:48+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 18.55,
-  "vix3m": 20.49,
-  "ratio": 0.905,
+  "vix": 21.67,
+  "vix3m": 22.54,
+  "ratio": 0.961,
   "on": false
  },
  "events": {
@@ -15,17 +15,17 @@
    {
     "name": "JOBS",
     "date": "2026-12-04",
-    "days": 1
+    "days": 0
    },
    {
     "name": "FOMC",
     "date": "2026-12-09",
-    "days": 6
+    "days": 5
    },
    {
     "name": "CPI",
     "date": "2026-12-10",
-    "days": 7
+    "days": 6
    }
   ],
   "stale": false
@@ -56,43 +56,45 @@
  },
  "tail": {
   "structure": "TAIL",
-  "dte": 57,
+  "dte": 56,
   "legs": [
    {
     "action": "BUY",
     "type": "put",
-    "strike": 665.0,
-    "bid": 3.84,
-    "ask": 3.91,
-    "mid": 3.88,
-    "oi": 1743,
-    "volume": 8,
-    "delta": -0.1
+    "strike": 655.0,
+    "bid": 4.93,
+    "ask": 5.11,
+    "mid": 5.02,
+    "oi": 10824,
+    "volume": 15,
+    "delta": -0.12
    },
    {
     "action": "SELL",
     "type": "put",
-    "strike": 590.0,
-    "bid": 1.35,
-    "ask": 1.38,
-    "mid": 1.36,
-    "oi": 1038,
-    "volume": 6,
-    "delta": -0.03
+    "strike": 580.0,
+    "bid": 1.81,
+    "ask": 1.85,
+    "mid": 1.83,
+    "oi": 341,
+    "volume": 8,
+    "delta": -0.04
    }
   ],
-  "net_mid": 2.51,
-  "natural": 2.56,
+  "net_mid": 3.19,
+  "natural": 3.3,
   "width": 75.0,
-  "max_loss_per_contract": 251.0,
-  "pass": true,
-  "fails": [],
+  "max_loss_per_contract": 319.0,
+  "pass": false,
+  "fails": [
+   "open interest 341 under 500"
+  ],
   "ticker": "SPY",
   "expiry": "2027-01-29",
   "balance": 0,
   "can_buy": 0.0,
-  "worst_fill": 2.54,
-  "order": "Put debit spread (hedge): BUY 1 SPY 2027-01-29 665 put and SELL 1 SPY 2027-01-29 590 put. Limit 2.51 debit (You pay). Do not accept worse than 2.54. In tastytrade this is a Long Put Vertical (debit), not a Short Put Vertical."
+  "worst_fill": 3.24,
+  "order": "Put debit spread (hedge): BUY 1 SPY 2027-01-29 655 put and SELL 1 SPY 2027-01-29 580 put. Limit 3.19 debit (You pay). Do not accept worse than 3.24. In tastytrade this is a Long Put Vertical (debit), not a Short Put Vertical."
  },
  "stats": {
   "closed": 0,
