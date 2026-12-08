@@ -1,37 +1,32 @@
 {
- "generated": "2026-12-04T22:41:48+00:00",
+ "generated": "2026-12-08T04:33:57+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 21.67,
-  "vix3m": 22.54,
-  "ratio": 0.961,
+  "vix": 23.26,
+  "vix3m": 23.8,
+  "ratio": 0.977,
   "on": false
  },
  "events": {
   "blocked": true,
-  "reason": "Event blackout: JOBS 2026-12-04",
+  "reason": "Event blackout: FOMC 2026-12-09, CPI 2026-12-10",
   "upcoming": [
-   {
-    "name": "JOBS",
-    "date": "2026-12-04",
-    "days": 0
-   },
    {
     "name": "FOMC",
     "date": "2026-12-09",
-    "days": 5
+    "days": 1
    },
    {
     "name": "CPI",
     "date": "2026-12-10",
-    "days": 6
+    "days": 2
    }
   ],
   "stale": false
  },
  "pause": null,
- "blocked": "Event blackout: JOBS 2026-12-04",
+ "blocked": "Event blackout: FOMC 2026-12-09, CPI 2026-12-10",
  "risk_pct": 0.015,
  "account_size": 50000,
  "max_open": 3,
@@ -39,7 +34,7 @@
  "no_trade": [
   {
    "ticker": "ALL",
-   "reason": "Event blackout: JOBS 2026-12-04"
+   "reason": "Event blackout: FOMC 2026-12-09, CPI 2026-12-10"
   }
  ],
  "positions": [],
@@ -54,48 +49,7 @@
   "groups_held": {},
   "max_open": 3
  },
- "tail": {
-  "structure": "TAIL",
-  "dte": 56,
-  "legs": [
-   {
-    "action": "BUY",
-    "type": "put",
-    "strike": 655.0,
-    "bid": 4.93,
-    "ask": 5.11,
-    "mid": 5.02,
-    "oi": 10824,
-    "volume": 15,
-    "delta": -0.12
-   },
-   {
-    "action": "SELL",
-    "type": "put",
-    "strike": 580.0,
-    "bid": 1.81,
-    "ask": 1.85,
-    "mid": 1.83,
-    "oi": 341,
-    "volume": 8,
-    "delta": -0.04
-   }
-  ],
-  "net_mid": 3.19,
-  "natural": 3.3,
-  "width": 75.0,
-  "max_loss_per_contract": 319.0,
-  "pass": false,
-  "fails": [
-   "open interest 341 under 500"
-  ],
-  "ticker": "SPY",
-  "expiry": "2027-01-29",
-  "balance": 0,
-  "can_buy": 0.0,
-  "worst_fill": 3.24,
-  "order": "Put debit spread (hedge): BUY 1 SPY 2027-01-29 655 put and SELL 1 SPY 2027-01-29 580 put. Limit 3.19 debit (You pay). Do not accept worse than 3.24. In tastytrade this is a Long Put Vertical (debit), not a Short Put Vertical."
- },
+ "tail": null,
  "stats": {
   "closed": 0,
   "total_pnl": 0,
