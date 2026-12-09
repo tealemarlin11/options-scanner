@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08T04:33:57+00:00",
+ "generated": "2026-12-09T01:25:06+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 23.26,
-  "vix3m": 23.8,
-  "ratio": 0.977,
+  "vix": 21.83,
+  "vix3m": 22.82,
+  "ratio": 0.957,
   "on": false
  },
  "events": {
@@ -15,12 +15,12 @@
    {
     "name": "FOMC",
     "date": "2026-12-09",
-    "days": 1
+    "days": 0
    },
    {
     "name": "CPI",
     "date": "2026-12-10",
-    "days": 2
+    "days": 1
    }
   ],
   "stale": false
