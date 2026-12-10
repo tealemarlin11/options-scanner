@@ -1,32 +1,27 @@
 {
- "generated": "2026-12-09T01:25:06+00:00",
+ "generated": "2026-12-10T05:54:29+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 21.83,
-  "vix3m": 22.82,
-  "ratio": 0.957,
+  "vix": 20.73,
+  "vix3m": 22.08,
+  "ratio": 0.939,
   "on": false
  },
  "events": {
   "blocked": true,
-  "reason": "Event blackout: FOMC 2026-12-09, CPI 2026-12-10",
+  "reason": "Event blackout: CPI 2026-12-10",
   "upcoming": [
-   {
-    "name": "FOMC",
-    "date": "2026-12-09",
-    "days": 0
-   },
    {
     "name": "CPI",
     "date": "2026-12-10",
-    "days": 1
+    "days": 0
    }
   ],
   "stale": false
  },
  "pause": null,
- "blocked": "Event blackout: FOMC 2026-12-09, CPI 2026-12-10",
+ "blocked": "Event blackout: CPI 2026-12-10",
  "risk_pct": 0.015,
  "account_size": 50000,
  "max_open": 3,
@@ -34,7 +29,7 @@
  "no_trade": [
   {
    "ticker": "ALL",
-   "reason": "Event blackout: FOMC 2026-12-09, CPI 2026-12-10"
+   "reason": "Event blackout: CPI 2026-12-10"
   }
  ],
  "positions": [],
