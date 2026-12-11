@@ -1,35 +1,126 @@
 {
- "generated": "2026-12-10T05:54:29+00:00",
+ "generated": "2026-12-11T07:45:43+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 20.73,
-  "vix3m": 22.08,
-  "ratio": 0.939,
-  "on": false
+  "vix": 26.23,
+  "vix3m": 25.83,
+  "ratio": 1.015,
+  "on": true
  },
  "events": {
-  "blocked": true,
-  "reason": "Event blackout: CPI 2026-12-10",
-  "upcoming": [
-   {
-    "name": "CPI",
-    "date": "2026-12-10",
-    "days": 0
-   }
-  ],
+  "blocked": false,
+  "reason": null,
+  "upcoming": [],
   "stale": false
  },
  "pause": null,
- "blocked": "Event blackout: CPI 2026-12-10",
+ "blocked": null,
  "risk_pct": 0.015,
  "account_size": 50000,
  "max_open": 3,
  "tickets": [],
  "no_trade": [
   {
-   "ticker": "ALL",
-   "reason": "Event blackout: CPI 2026-12-10"
+   "ticker": "SPY",
+   "spot": 703.5,
+   "trend": {
+    "state": "DOWN",
+    "close": 703.5,
+    "sma200": 735.26,
+    "sma50": 750.09
+   },
+   "iv_rank": 56.9,
+   "rank_source": "^VIX",
+   "reason": "Stress brake on: no new credit spreads"
+  },
+  {
+   "ticker": "QQQ",
+   "spot": 632.6,
+   "trend": {
+    "state": "DOWN",
+    "close": 632.6,
+    "sma200": 685.95,
+    "sma50": 690.73
+   },
+   "iv_rank": 60.4,
+   "rank_source": "^VXN",
+   "reason": "Stress brake on: no new credit spreads"
+  },
+  {
+   "ticker": "IWM",
+   "spot": 264.13,
+   "trend": {
+    "state": "DOWN",
+    "close": 264.13,
+    "sma200": 280.08,
+    "sma50": 275.28
+   },
+   "iv_rank": 69.9,
+   "rank_source": "20-day realized vol (fallback)",
+   "reason": "Stress brake on: no new credit spreads"
+  },
+  {
+   "ticker": "GLD",
+   "spot": 338.14,
+   "trend": {
+    "state": "DOWN",
+    "close": 338.14,
+    "sma200": 397.63,
+    "sma50": 360.77
+   },
+   "iv_rank": 41.5,
+   "rank_source": "^GVZ",
+   "reason": "Liquidity or pricing rules not met",
+   "details": [
+    "2027-01-29: thin chain",
+    "2027-01-22: thin chain"
+   ],
+   "structure": "PDS"
+  },
+  {
+   "ticker": "TLT",
+   "spot": 81.55,
+   "trend": {
+    "state": "MIXED",
+    "close": 81.55,
+    "sma200": 83.59,
+    "sma50": 80.25
+   },
+   "iv_rank": 93.7,
+   "rank_source": "20-day realized vol (fallback)",
+   "reason": "Trend mixed: close is between the 50 and 200 day averages"
+  },
+  {
+   "ticker": "XLE",
+   "spot": 61.79,
+   "trend": {
+    "state": "UP",
+    "close": 61.79,
+    "sma200": 60.23,
+    "sma50": 64.45
+   },
+   "iv_rank": 9.0,
+   "rank_source": "^OVX",
+   "reason": "Liquidity or pricing rules not met",
+   "details": [
+    "2027-01-29: thin chain",
+    "2027-01-22: open interest 1 under 500; bid-ask 0.85 too wide; open interest 0 under 500; bid-ask 0.58 too wide; cost 2.72 over 40% of the 6.5 width; slippage 0.72 is 26% of the cost"
+   ],
+   "structure": "CDS"
+  },
+  {
+   "ticker": "XLF",
+   "spot": 54.67,
+   "trend": {
+    "state": "UP",
+    "close": 54.67,
+    "sma200": 54.28,
+    "sma50": 56.17
+   },
+   "iv_rank": 56.9,
+   "rank_source": "^VIX",
+   "reason": "Price shock: last move -2.7% is over 2.5 sigma"
   }
  ],
  "positions": [],
