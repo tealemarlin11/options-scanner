@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T07:45:43+00:00",
+ "generated": "2026-12-12T07:48:43+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 26.23,
-  "vix3m": 25.83,
-  "ratio": 1.015,
-  "on": true
+  "vix": 23.25,
+  "vix3m": 24.22,
+  "ratio": 0.96,
+  "on": false
  },
  "events": {
   "blocked": false,
@@ -23,104 +23,118 @@
  "no_trade": [
   {
    "ticker": "SPY",
-   "spot": 703.5,
+   "spot": 705.29,
    "trend": {
     "state": "DOWN",
-    "close": 703.5,
-    "sma200": 735.26,
-    "sma50": 750.09
+    "close": 705.29,
+    "sma200": 735.34,
+    "sma50": 748.92
    },
-   "iv_rank": 56.9,
+   "iv_rank": 43.6,
    "rank_source": "^VIX",
-   "reason": "Stress brake on: no new credit spreads"
+   "reason": "Liquidity or pricing rules not met",
+   "details": [
+    "2027-01-29: open interest 271 under 500; bid-ask 3.84 too wide; open interest 42 under 500; slippage 1.99 is 14% of the cost"
+   ],
+   "structure": "PDS"
   },
   {
    "ticker": "QQQ",
-   "spot": 632.6,
+   "spot": 640.57,
    "trend": {
     "state": "DOWN",
-    "close": 632.6,
-    "sma200": 685.95,
-    "sma50": 690.73
+    "close": 640.57,
+    "sma200": 686.11,
+    "sma50": 688.7
    },
-   "iv_rank": 60.4,
+   "iv_rank": 49.3,
    "rank_source": "^VXN",
-   "reason": "Stress brake on: no new credit spreads"
+   "reason": "Liquidity or pricing rules not met",
+   "details": [
+    "2027-01-29: open interest 135 under 500"
+   ],
+   "structure": "PDS"
   },
   {
    "ticker": "IWM",
-   "spot": 264.13,
+   "spot": 263.25,
    "trend": {
     "state": "DOWN",
-    "close": 264.13,
-    "sma200": 280.08,
-    "sma50": 275.28
+    "close": 263.25,
+    "sma200": 280.07,
+    "sma50": 274.97
    },
-   "iv_rank": 69.9,
+   "iv_rank": 67.7,
    "rank_source": "20-day realized vol (fallback)",
-   "reason": "Stress brake on: no new credit spreads"
+   "reason": "Liquidity or pricing rules not met",
+   "details": [
+    "2027-01-15: credit 0.60 under 18% of the 5 width",
+    "2027-01-22: open interest 210 under 500; open interest 237 under 500; credit 0.69 under 18% of the 4 width",
+    "2027-01-29: open interest 67 under 500; open interest 0 under 500; credit 0.66 under 18% of the 4 width"
+   ],
+   "structure": "CCS"
   },
   {
    "ticker": "GLD",
-   "spot": 338.14,
+   "spot": 340.79,
    "trend": {
     "state": "DOWN",
-    "close": 338.14,
-    "sma200": 397.63,
-    "sma50": 360.77
+    "close": 340.79,
+    "sma200": 396.94,
+    "sma50": 359.94
    },
-   "iv_rank": 41.5,
+   "iv_rank": 36.0,
    "rank_source": "^GVZ",
    "reason": "Liquidity or pricing rules not met",
    "details": [
-    "2027-01-29: thin chain",
-    "2027-01-22: thin chain"
+    "2027-01-29: open interest 2 under 500; open interest 0 under 500; cost 6.80 over 40% of the 16 width"
    ],
    "structure": "PDS"
   },
   {
    "ticker": "TLT",
-   "spot": 81.55,
+   "spot": 81.78,
    "trend": {
     "state": "MIXED",
-    "close": 81.55,
-    "sma200": 83.59,
-    "sma50": 80.25
+    "close": 81.78,
+    "sma200": 83.55,
+    "sma50": 80.33
    },
-   "iv_rank": 93.7,
+   "iv_rank": 76.0,
    "rank_source": "20-day realized vol (fallback)",
    "reason": "Trend mixed: close is between the 50 and 200 day averages"
   },
   {
    "ticker": "XLE",
-   "spot": 61.79,
+   "spot": 58.82,
    "trend": {
-    "state": "UP",
-    "close": 61.79,
-    "sma200": 60.23,
-    "sma50": 64.45
+    "state": "DOWN",
+    "close": 58.82,
+    "sma200": 60.25,
+    "sma50": 64.37
    },
-   "iv_rank": 9.0,
+   "iv_rank": 12.6,
    "rank_source": "^OVX",
-   "reason": "Liquidity or pricing rules not met",
-   "details": [
-    "2027-01-29: thin chain",
-    "2027-01-22: open interest 1 under 500; bid-ask 0.85 too wide; open interest 0 under 500; bid-ask 0.58 too wide; cost 2.72 over 40% of the 6.5 width; slippage 0.72 is 26% of the cost"
-   ],
-   "structure": "CDS"
+   "reason": "Price shock: last move -4.8% is over 2.5 sigma"
   },
   {
    "ticker": "XLF",
-   "spot": 54.67,
+   "spot": 54.31,
    "trend": {
     "state": "UP",
-    "close": 54.67,
-    "sma200": 54.28,
-    "sma50": 56.17
+    "close": 54.31,
+    "sma200": 54.29,
+    "sma50": 56.19
    },
-   "iv_rank": 56.9,
+   "iv_rank": 43.6,
    "rank_source": "^VIX",
-   "reason": "Price shock: last move -2.7% is over 2.5 sigma"
+   "reason": "Liquidity or pricing rules not met",
+   "details": [
+    "2027-01-15: bid-ask 0.19 too wide; bid-ask 0.15 too wide; credit 0.13 under 18% of the 1 width; slippage 0.17 is 131% of the credit",
+    "2027-01-22: open interest 3 under 500; bid-ask 0.36 too wide; bid-ask 0.32 too wide; credit 0.03 under 18% of the 1 width; slippage 0.34 is 1133% of the credit",
+    "2027-01-29: no strike for the long leg"
+   ],
+   "structure": "PCS"
   }
  ],
  "positions": [],
@@ -135,7 +149,46 @@
   "groups_held": {},
   "max_open": 3
  },
- "tail": null,
+ "tail": {
+  "structure": "TAIL",
+  "dte": 69,
+  "legs": [
+   {
+    "action": "BUY",
+    "type": "put",
+    "strike": 635.0,
+    "bid": 6.78,
+    "ask": 6.95,
+    "mid": 6.87,
+    "oi": 1521,
+    "volume": 82,
+    "delta": -0.14
+   },
+   {
+    "action": "SELL",
+    "type": "put",
+    "strike": 565.0,
+    "bid": 2.53,
+    "ask": 2.58,
+    "mid": 2.55,
+    "oi": 1712,
+    "volume": 673,
+    "delta": -0.05
+   }
+  ],
+  "net_mid": 4.31,
+  "natural": 4.42,
+  "width": 70.0,
+  "max_loss_per_contract": 431.0,
+  "pass": true,
+  "fails": [],
+  "ticker": "SPY",
+  "expiry": "2027-02-19",
+  "balance": 0,
+  "can_buy": 0.0,
+  "worst_fill": 4.36,
+  "order": "Put debit spread (hedge): BUY 1 SPY 2027-02-19 635 put and SELL 1 SPY 2027-02-19 565 put. Limit 4.31 debit (You pay). Do not accept worse than 4.36. In tastytrade this is a Long Put Vertical (debit), not a Short Put Vertical."
+ },
  "stats": {
   "closed": 0,
   "total_pnl": 0,

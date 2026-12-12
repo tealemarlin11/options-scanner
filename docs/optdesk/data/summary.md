@@ -1,4 +1,4 @@
-Option desk, 2026-12-11
-Stress brake: ON
+Option desk, 2026-12-12
+Stress brake: off
 
 Open risk: 0, SPY-equivalent delta 0.0 shares, theta/day 0.0
