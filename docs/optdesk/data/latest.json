@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15T12:09:20+00:00",
+ "generated": "2026-12-16T07:26:41+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 24.01,
+  "vix": 24.61,
   "vix3m": 25.06,
-  "ratio": 0.958,
+  "ratio": 0.982,
   "on": false
  },
  "events": {
@@ -30,10 +30,11 @@
     "sma200": 735.39,
     "sma50": 747.47
    },
-   "iv_rank": 47.1,
+   "iv_rank": 49.7,
    "rank_source": "^VIX",
    "reason": "Liquidity or pricing rules not met",
    "details": [
+    "2027-02-19: thin chain",
     "2027-01-29: thin chain"
    ],
    "structure": "PDS"
@@ -51,7 +52,7 @@
    "rank_source": "^VXN",
    "reason": "Liquidity or pricing rules not met",
    "details": [
-    "2027-01-15: open interest 16 under 500; open interest 245 under 500",
+    "2027-01-15: no strike for the long leg",
     "2027-01-22: thin chain",
     "2027-01-29: thin chain"
    ],
@@ -89,6 +90,7 @@
    "rank_source": "^GVZ",
    "reason": "Liquidity or pricing rules not met",
    "details": [
+    "2027-02-19: could not pair strikes by delta",
     "2027-01-29: thin chain"
    ],
    "structure": "PDS"
@@ -119,6 +121,7 @@
    "rank_source": "^OVX",
    "reason": "Liquidity or pricing rules not met",
    "details": [
+    "2027-02-19: thin chain",
     "2027-01-29: thin chain"
    ],
    "structure": "PDS"
@@ -132,10 +135,11 @@
     "sma200": 54.3,
     "sma50": 56.19
    },
-   "iv_rank": 47.1,
+   "iv_rank": 49.7,
    "rank_source": "^VIX",
    "reason": "Liquidity or pricing rules not met",
    "details": [
+    "2027-02-19: thin chain",
     "2027-01-29: thin chain"
    ],
    "structure": "PDS"
