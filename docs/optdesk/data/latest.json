@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:48:20+00:00",
+ "generated": "2026-12-25T20:46:54+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
@@ -11,7 +11,13 @@
  "events": {
   "blocked": false,
   "reason": null,
-  "upcoming": [],
+  "upcoming": [
+   {
+    "name": "JOBS",
+    "date": "2027-01-08",
+    "days": 14
+   }
+  ],
   "stale": false
  },
  "pause": null,
@@ -99,6 +105,7 @@
    "rank_source": "20-day realized vol (fallback)",
    "reason": "Liquidity or pricing rules not met",
    "details": [
+    "2027-02-19: credit 0.08 under 18% of the 1 width; slippage 0.01 is 19% of the credit",
     "2027-01-29: open interest 216 under 500; open interest 308 under 500; credit 0.11 under 18% of the 1 width; slippage 0.01 is 14% of the credit",
     "2027-01-22: credit 0.10 under 18% of the 1 width; slippage 0.01 is 15% of the credit"
    ],
@@ -153,7 +160,7 @@
  },
  "tail": {
   "structure": "TAIL",
-  "dte": 57,
+  "dte": 56,
   "legs": [
    {
     "action": "BUY",
