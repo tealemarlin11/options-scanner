@@ -6,14 +6,12 @@ ABBV,AbbVie,Health Care
 ACN,Accenture,Information Technology
 ADBE,Adobe Inc.,Information Technology
 AMD,Advanced Micro Devices,Information Technology
-AES,AES Corporation,Utilities
 AFL,Aflac,Financials
 A,Agilent Technologies,Health Care
 APD,Air Products,Materials
 ABNB,Airbnb,Consumer Discretionary
 AKAM,Akamai Technologies,Information Technology
 ALB,Albemarle Corporation,Materials
-ARE,Alexandria Real Estate Equities,Real Estate
 ALGN,Align Technology,Health Care
 ALLE,Allegion,Industrials
 LNT,Alliant Energy,Utilities
@@ -61,7 +59,6 @@ BAX,Baxter International,Health Care
 BDX,Becton Dickinson,Health Care
 BRK.B,Berkshire Hathaway,Financials
 BBY,Best Buy,Consumer Discretionary
-TECH,Bio-Techne,Health Care
 BIIB,Biogen,Health Care
 BLK,BlackRock,Financials
 BX,Blackstone Inc.,Financials
@@ -98,6 +95,7 @@ CF,CF Industries,Materials
 CRL,Charles River Laboratories,Health Care
 SCHW,Charles Schwab Corporation,Financials
 CHTR,Charter Communications,Communication Services
+LNG,Cheniere Energy,Energy
 CVX,Chevron Corporation,Energy
 CMG,Chipotle Mexican Grill,Consumer Discretionary
 CB,Chubb Limited,Financials
@@ -321,7 +319,6 @@ MPWR,Monolithic Power Systems,Information Technology
 MNST,Monster Beverage,Consumer Staples
 MCO,Moody's Corporation,Financials
 MS,Morgan Stanley,Financials
-MOS,Mosaic Company (The),Materials
 MSI,Motorola Solutions,Information Technology
 MSCI,MSCI,Financials
 NDAQ,"Nasdaq, Inc.",Financials
@@ -393,7 +390,9 @@ RSG,Republic Services,Industrials
 RMD,ResMed,Health Care
 RVTY,Revvity,Health Care
 HOOD,Robinhood Markets,Financials
+RKT,Rocket Companies,Financials
 ROK,Rockwell Automation,Industrials
+ROIV,Roivant Sciences,Health Care
 ROL,"Rollins, Inc.",Industrials
 ROP,Roper Technologies,Information Technology
 ROST,Ross Stores,Consumer Discretionary
@@ -407,6 +406,7 @@ SLB,Schlumberger,Energy
 STX,Seagate Technology,Information Technology
 SRE,Sempra,Utilities
 NOW,ServiceNow,Information Technology
+SN,SharkNinja,Consumer Discretionary
 SHW,Sherwin-Williams,Materials
 SPG,Simon Property Group,Real Estate
 SKYD,Skydance,Communication Services
