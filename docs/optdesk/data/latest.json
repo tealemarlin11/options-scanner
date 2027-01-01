@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T21:29:31+00:00",
+ "generated": "2027-01-01T21:47:10+00:00",
  "rules_version": "1.2",
  "is_monday": false,
  "stress": {
-  "vix": 17.65,
-  "vix3m": 19.78,
-  "ratio": 0.892,
+  "vix": 17.69,
+  "vix3m": 19.8,
+  "ratio": 0.893,
   "on": false
  },
  "events": {
@@ -15,12 +15,12 @@
    {
     "name": "JOBS",
     "date": "2027-01-08",
-    "days": 8
+    "days": 7
    },
    {
     "name": "CPI",
     "date": "2027-01-13",
-    "days": 13
+    "days": 12
    }
   ],
   "stale": false
@@ -36,58 +36,10 @@
     {
      "action": "BUY",
      "type": "put",
-     "strike": 735.0,
-     "bid": 19.29,
-     "ask": 19.85,
-     "mid": 19.57,
-     "oi": 8232,
-     "volume": 1038,
-     "delta": -0.58
-    },
-    {
-     "action": "SELL",
-     "type": "put",
-     "strike": 705.0,
-     "bid": 9.22,
-     "ask": 9.29,
-     "mid": 9.25,
-     "oi": 4251,
-     "volume": 2736,
-     "delta": -0.29
-    }
-   ],
-   "net_mid": 10.32,
-   "natural": 10.63,
-   "width": 30.0,
-   "max_loss_per_contract": 1032.0,
-   "max_profit_per_contract": 1968.0,
-   "take_profit_close_at": 15.48,
-   "stop_close_at": 5.16,
-   "worst_fill": 10.48,
-   "slip_pct": 3.1,
-   "structure": "PDS",
-   "dte": 50,
-   "pass": true,
-   "fails": [],
-   "ticker": "SPY",
-   "expiry": "2027-02-19",
-   "spot": 723.38,
-   "trend": "DOWN",
-   "iv_rank": 15.9,
-   "risk_mult": 0.5,
-   "order": "Put debit spread: BUY 1 SPY 2027-02-19 735 put and SELL 1 SPY 2027-02-19 705 put. Limit 10.32 debit (You pay). Do not accept worse than 10.48.",
-   "skipped": "Too big for your risk limit: one contract can lose 1032, your limit is 375",
-   "chosen": false
-  },
-  {
-   "legs": [
-    {
-     "action": "BUY",
-     "type": "put",
      "strike": 680.0,
-     "bid": 27.39,
+     "bid": 27.41,
      "ask": 27.61,
-     "mid": 27.5,
+     "mid": 27.51,
      "oi": 13901,
      "volume": 468,
      "delta": -0.61
@@ -96,35 +48,35 @@
      "action": "SELL",
      "type": "put",
      "strike": 640.0,
-     "bid": 12.06,
-     "ask": 12.18,
-     "mid": 12.12,
+     "bid": 12.1,
+     "ask": 12.24,
+     "mid": 12.17,
      "oi": 31962,
      "volume": 1863,
      "delta": -0.3
     }
    ],
-   "net_mid": 15.38,
-   "natural": 15.55,
+   "net_mid": 15.34,
+   "natural": 15.51,
    "width": 40.0,
-   "max_loss_per_contract": 1538.0,
-   "max_profit_per_contract": 2462.0,
-   "take_profit_close_at": 23.07,
-   "stop_close_at": 7.69,
-   "worst_fill": 15.46,
+   "max_loss_per_contract": 1534.0,
+   "max_profit_per_contract": 2466.0,
+   "take_profit_close_at": 23.01,
+   "stop_close_at": 7.67,
+   "worst_fill": 15.42,
    "slip_pct": 1.1,
    "structure": "PDS",
-   "dte": 50,
+   "dte": 49,
    "pass": true,
    "fails": [],
    "ticker": "QQQ",
    "expiry": "2027-02-19",
    "spot": 662.52,
    "trend": "DOWN",
-   "iv_rank": 17.2,
+   "iv_rank": 17.3,
    "risk_mult": 0.5,
-   "order": "Put debit spread: BUY 1 QQQ 2027-02-19 680 put and SELL 1 QQQ 2027-02-19 640 put. Limit 15.38 debit (You pay). Do not accept worse than 15.46.",
-   "skipped": "Too big for your risk limit: one contract can lose 1538, your limit is 375",
+   "order": "Put debit spread: BUY 1 QQQ 2027-02-19 680 put and SELL 1 QQQ 2027-02-19 640 put. Limit 15.34 debit (You pay). Do not accept worse than 15.42.",
+   "skipped": "Too big for your risk limit: one contract can lose 1534, your limit is 375",
    "chosen": false
   },
   {
@@ -133,9 +85,9 @@
      "action": "BUY",
      "type": "put",
      "strike": 265.0,
-     "bid": 8.45,
-     "ask": 8.66,
-     "mid": 8.55,
+     "bid": 8.46,
+     "ask": 8.67,
+     "mid": 8.57,
      "oi": 12833,
      "volume": 2428,
      "delta": -0.59
@@ -145,24 +97,24 @@
      "type": "put",
      "strike": 253.0,
      "bid": 3.92,
-     "ask": 4.0,
-     "mid": 3.96,
+     "ask": 4.02,
+     "mid": 3.97,
      "oi": 2173,
      "volume": 196,
      "delta": -0.3
     }
    ],
    "net_mid": 4.6,
-   "natural": 4.74,
+   "natural": 4.75,
    "width": 12.0,
    "max_loss_per_contract": 460.0,
    "max_profit_per_contract": 740.0,
    "take_profit_close_at": 6.9,
    "stop_close_at": 2.3,
-   "worst_fill": 4.67,
-   "slip_pct": 3.2,
+   "worst_fill": 4.68,
+   "slip_pct": 3.4,
    "structure": "PDS",
-   "dte": 50,
+   "dte": 49,
    "pass": true,
    "fails": [],
    "ticker": "IWM",
@@ -171,12 +123,30 @@
    "trend": "DOWN",
    "iv_rank": 37.6,
    "risk_mult": 0.5,
-   "order": "Put debit spread: BUY 1 IWM 2027-02-19 265 put and SELL 1 IWM 2027-02-19 253 put. Limit 4.60 debit (You pay). Do not accept worse than 4.67.",
+   "order": "Put debit spread: BUY 1 IWM 2027-02-19 265 put and SELL 1 IWM 2027-02-19 253 put. Limit 4.60 debit (You pay). Do not accept worse than 4.68.",
    "skipped": "Too big for your risk limit: one contract can lose 460, your limit is 375",
    "chosen": false
   }
  ],
  "no_trade": [
+  {
+   "ticker": "SPY",
+   "spot": 723.41,
+   "trend": {
+    "state": "DOWN",
+    "close": 723.41,
+    "sma200": 738.34,
+    "sma50": 735.76
+   },
+   "iv_rank": 16.1,
+   "rank_source": "^VIX",
+   "reason": "Liquidity or pricing rules not met",
+   "details": [
+    "2027-02-19: bid-ask 2.61 too wide; slippage 1.35 is 13% of the cost",
+    "2027-02-26: open interest 357 under 500; bid-ask 2.67 too wide; open interest 260 under 500; slippage 1.40 is 12% of the cost"
+   ],
+   "structure": "PDS"
+  },
   {
    "ticker": "GLD",
    "spot": 326.88,
@@ -190,7 +160,7 @@
    "rank_source": "^GVZ",
    "reason": "Liquidity or pricing rules not met",
    "details": [
-    "2027-02-19: cost 9.07 over 40% of the 20 width"
+    "2027-02-19: cost 9.12 over 40% of the 20 width"
    ],
    "structure": "PDS"
   },
@@ -209,10 +179,10 @@
   },
   {
    "ticker": "XLE",
-   "spot": 62.77,
+   "spot": 62.74,
    "trend": {
     "state": "UP",
-    "close": 62.77,
+    "close": 62.74,
     "sma200": 60.49,
     "sma50": 63.02
    },
@@ -226,18 +196,18 @@
   },
   {
    "ticker": "XLF",
-   "spot": 54.92,
+   "spot": 54.9,
    "trend": {
     "state": "UP",
-    "close": 54.92,
+    "close": 54.9,
     "sma200": 54.58,
     "sma50": 56.25
    },
-   "iv_rank": 15.9,
+   "iv_rank": 16.1,
    "rank_source": "^VIX",
    "reason": "Liquidity or pricing rules not met",
    "details": [
-    "2027-02-19: bid-ask 0.22 too wide; bid-ask 0.06 too wide; cost 1.52 over 40% of the 3 width; slippage 0.14 is 9% of the cost"
+    "2027-02-19: bid-ask 0.22 too wide; bid-ask 0.18 too wide; cost 1.58 over 40% of the 3 width; slippage 0.20 is 13% of the cost"
    ],
    "structure": "CDS"
   }
@@ -256,15 +226,15 @@
  },
  "tail": {
   "structure": "TAIL",
-  "dte": 57,
+  "dte": 56,
   "legs": [
    {
     "action": "BUY",
     "type": "put",
     "strike": 651.0,
-    "bid": 3.38,
-    "ask": 3.44,
-    "mid": 3.41,
+    "bid": 3.4,
+    "ask": 3.45,
+    "mid": 3.42,
     "oi": 141,
     "volume": 2,
     "delta": -0.09
@@ -281,10 +251,10 @@
     "delta": -0.03
    }
   ],
-  "net_mid": 2.31,
-  "natural": 2.35,
+  "net_mid": 2.32,
+  "natural": 2.36,
   "width": 71.0,
-  "max_loss_per_contract": 231.0,
+  "max_loss_per_contract": 232.5,
   "pass": false,
   "fails": [
    "open interest 141 under 500"
@@ -293,8 +263,8 @@
   "expiry": "2027-02-26",
   "balance": 0,
   "can_buy": 0.0,
-  "worst_fill": 2.33,
-  "order": "Put debit spread (hedge): BUY 1 SPY 2027-02-26 651 put and SELL 1 SPY 2027-02-26 580 put. Limit 2.31 debit (You pay). Do not accept worse than 2.33. In tastytrade this is a Long Put Vertical (debit), not a Short Put Vertical."
+  "worst_fill": 2.34,
+  "order": "Put debit spread (hedge): BUY 1 SPY 2027-02-26 651 put and SELL 1 SPY 2027-02-26 580 put. Limit 2.32 debit (You pay). Do not accept worse than 2.34. In tastytrade this is a Long Put Vertical (debit), not a Short Put Vertical."
  },
  "stats": {
   "closed": 0,
